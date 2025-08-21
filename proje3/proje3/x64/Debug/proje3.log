@@ -1,0 +1,3 @@
+﻿  proje3.cpp
+C:\Users\yaren\source\repos\github1\proje3\proje3\proje3.cpp(180,53): warning C4566: character represented by universal-character-name '\uFFFD' cannot be represented in the current code page (1254)
+  proje3.vcxproj -> C:\Users\yaren\source\repos\github1\proje3\x64\Debug\proje3.exe

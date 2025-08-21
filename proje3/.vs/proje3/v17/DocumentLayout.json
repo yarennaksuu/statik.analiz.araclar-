@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yaren\\source\\repos\\github1\\proje3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D35813-978C-4750-A9E2-304FACE54D82}|proje3\\proje3.vcxproj|C:\\Users\\yaren\\source\\repos\\github1\\proje3\\proje3\\proje3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C5D35813-978C-4750-A9E2-304FACE54D82}|proje3\\proje3.vcxproj|solutionrelative:proje3\\proje3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "proje3.cpp",
+              "DocumentMoniker": "C:\\Users\\yaren\\source\\repos\\github1\\proje3\\proje3\\proje3.cpp",
+              "RelativeDocumentMoniker": "proje3\\proje3.cpp",
+              "ToolTip": "C:\\Users\\yaren\\source\\repos\\github1\\proje3\\proje3\\proje3.cpp",
+              "RelativeToolTip": "proje3\\proje3.cpp",
+              "ViewState": "AgIAAGkBAAAAAAAAAAAswJ8BAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-21T12:41:28.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
