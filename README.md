@@ -1,5 +1,3 @@
-# statik.analiz.araclar
-# yaren-aksu
 # PE Dosya Analiz ve Arama Araçları
 
 Windows 10/11 ortamında çalışan, herhangi bir dış kütüphane gerektirmeden dosya ve klasörlerde belirli içeriklerin aranmasını sağlayan dört temel uygulama seti.
